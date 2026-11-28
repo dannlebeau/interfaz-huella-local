@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+# Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
 """
 Transforma el Excel de proyectos de Huella Local
 (origen/Resumen_Proyectos_Huella_Local.xlsx, hoja PROYECTOS) al JSON agrupado

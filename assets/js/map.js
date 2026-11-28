@@ -1,3 +1,6 @@
+// Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+// Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
+
 //=============== FIRMA Y CLICK DERECHO ===============//
 // Bloquea el menú contextual (click derecho). No impide ver el código con
 // F12/Ctrl+U -- ningún sitio puede evitar eso -- pero saca el atajo directo.
@@ -1383,6 +1386,7 @@ const buscador = L.Control.geocoder({
     showUniqueResult: true,
 }).on('markgeocode', e => mostrarResultadoBusqueda(e.geocode)).addTo(map);
 
+map.attributionControl.addAttribution('Desarrollado por <a href="https://dannlebeau.github.io/ownroute.github.io/" target="_blank" rel="noopener">Dann LeBeau</a>');
 map.attributionControl.addAttribution('Búsqueda © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>');
 
 //=============== CARGAR DATOS INICIALES ===============//

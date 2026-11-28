@@ -1,0 +1,73 @@
+AVISO DE AUTORÍA Y CESIÓN DE DERECHOS
+=====================================
+
+Obra:        "Huella Local · Visualización de Proyectos en Chile"
+             (repositorio interfaz-huella-local)
+Autor:       Dann LeBeau, nombre de autor de Jose Cordova-Fredes
+             https://dannlebeau.github.io/ownroute.github.io/
+Cesionario:  Fundación Huella Local
+Período:     junio a noviembre de 2026 (versión 1.0.1)
+
+Este aviso describe el alcance de la cesión acordada entre el autor y la
+Fundación. Se lee junto con el acuerdo de cesión que firmen las partes.
+
+
+1. QUÉ SE CEDE
+--------------
+
+El autor cede a la Fundación Huella Local, de forma específica y limitada a
+esta obra, los derechos patrimoniales sobre el código fuente contenido en
+este repositorio, en la versión entregada: las páginas HTML, los estilos CSS,
+el código JavaScript y los scripts de Python.
+
+Con esa cesión la Fundación puede usar, copiar, modificar, publicar y
+distribuir este código, y encargar a terceros que lo mantengan.
+
+Los datos, el Excel de proyectos, las fotografías y los logos de la Fundación
+son de la Fundación y no forman parte de esta cesión, porque nunca fueron
+del autor.
+
+
+2. QUÉ NO SE CEDE
+-----------------
+
+a) El derecho moral de autor. Conforme a la Ley N° 17.336 de Propiedad
+   Intelectual de Chile, el derecho a ser reconocido como autor de la obra
+   es inalienable y no se transfiere con esta cesión.
+
+b) Las ideas, conceptos, métodos, enfoques de diseño, soluciones técnicas,
+   conocimientos y experiencia del autor. La cesión cubre solo la expresión
+   concreta de esta obra (el código de este repositorio), no las ideas que
+   hay detrás de ella.
+
+c) La libertad del autor para crear otras obras, para sí o para terceros,
+   que usen ideas, técnicas o enfoques similares, siempre que no copien el
+   código aquí cedido.
+
+
+3. RECONOCIMIENTO DE AUTORÍA
+----------------------------
+
+En respeto del derecho moral del punto 2.a, la Fundación mantendrá:
+
+- este archivo LICENSE y el archivo AUTHORS en el repositorio;
+- los avisos de autoría al inicio de cada archivo de código;
+- el crédito "Desarrollado por Dann LeBeau" en los sitios publicados con
+  esta obra o con versiones derivadas de ella.
+
+Una versión derivada puede agregar los créditos de quienes la modifiquen,
+sin quitar los del autor original.
+
+
+4. COMPONENTES DE TERCEROS
+--------------------------
+
+Esta cesión no cubre las bibliotecas y servicios de terceros que usa la obra,
+que se rigen por sus propias licencias:
+
+- Leaflet (BSD-2-Clause)
+- leaflet-control-geocoder (BSD-2-Clause)
+- ExcelJS (MIT)
+- Mapas base de OpenStreetMap (ODbL), OpenTopoMap (CC-BY-SA) y Esri
+  (términos de uso de Esri), y el buscador Nominatim (política de uso de
+  OpenStreetMap)
