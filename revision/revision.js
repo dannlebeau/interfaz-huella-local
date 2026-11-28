@@ -1,7 +1,13 @@
+// Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+// Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
+
 // Revisión de ubicaciones: se sube el Excel de proyectos, se pega la URL de
 // Google Maps de cada proyecto y se descarga el mismo Excel con la columna
 // URL completada. Todo ocurre en el navegador (sin servidor ni base de datos).
 'use strict';
+
+console.log('%cHuella Local %c· Revisión de ubicaciones\nConstruido por Dann LeBeau — https://dannlebeau.github.io/ownroute.github.io/',
+    'color:#3498db; font-weight:bold; font-size:14px;', 'font-size:12px;');
 
 const HOJA = 'PROYECTOS';
 const COL_URL = 'URL';
@@ -153,6 +159,7 @@ const capas = {
 };
 capas['Satélite'].addTo(mapa);
 L.control.layers(capas).addTo(mapa);
+mapa.attributionControl.addAttribution('Desarrollado por <a href="https://dannlebeau.github.io/ownroute.github.io/" target="_blank" rel="noopener">Dann LeBeau</a>');
 const grupo = L.featureGroup().addTo(mapa);
 
 function colorProyecto(p) {

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+# Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
 """
 Genera origen/Revision_Coordenadas.xlsx: la lista de proyectos cuya ubicación
 hay que revisar a mano, con el mismo criterio que usa transformar_proyectos.py.
