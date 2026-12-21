@@ -224,4 +224,12 @@ Level Security. Lo que sí está cubierto:
 
 ## 📄 Licencia
 
-Proyecto de Huella Local
+Desarrollado por [Dann LeBeau](https://dannlebeau.github.io/ownroute.github.io/)
+(nombre de autor de Jose Cordova-Fredes). Los derechos patrimoniales sobre este
+código están cedidos a la Fundación Huella Local, de forma específica para esta
+obra. El autor conserva el reconocimiento de autoría (derecho moral, Ley
+N° 17.336) y sus ideas, métodos y conocimientos.
+
+El detalle de qué se cede y qué no está en [LICENSE](LICENSE); la autoría, en
+[AUTHORS](AUTHORS). Hay que mantener los avisos de autoría del código y el
+crédito "Desarrollado por Dann LeBeau" en los sitios publicados.

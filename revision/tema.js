@@ -1,3 +1,6 @@
+// Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+// Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
+
 // Tema Sistema / Claro / Oscuro. Se carga en <head> antes de pintar.
 // Guarda la elección en localStorage ("sistema" no fija data-theme).
 (function () {

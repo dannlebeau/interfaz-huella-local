@@ -5,6 +5,19 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.0.1] - 2026-11-27
+
+### Added
+
+- `LICENSE`: aviso de autoría y cesión. Se ceden a la Fundación Huella Local los derechos patrimoniales sobre el código de esta obra; el autor conserva el derecho moral y sus ideas, métodos y conocimientos.
+- `AUTHORS`: autoría del código (Dann LeBeau, nombre de autor de Jose Cordova-Fredes).
+- Crédito "Desarrollado por Dann LeBeau" en la atribución del mapa público y de la revisión de ubicaciones.
+- Aviso de autoría al inicio de cada archivo HTML, CSS, JS y Python; firma en la consola y metas de autor en la revisión.
+
+### Changed
+
+- README: la sección Licencia explica la cesión y remite a `LICENSE` y `AUTHORS`.
+
 ## [1.0.0] - 2026-11-16
 
 ### Added
@@ -20,4 +33,5 @@ y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 - `scripts/transformar_proyectos.py` excluye los proyectos cuyo nombre dice "por definir", los que no tienen Código FHL y los de las subcategorías HH Profesionales, Diagnósticos Territoriales, Planes Maestros, Fortalecimiento comunitario, Manejo y gestión de RSD, Otros Estudios y Talleres y/o Capacitaciones.
 - `data/proyectos_comunas.json` regenerado desde el Excel actual: 390 proyectos (63 confirmados) de 482 filas.
 
+[1.0.1]: https://github.com/dannlebeau/interfaz-huella-local/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/dannlebeau/interfaz-huella-local/releases/tag/v1.0.0

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Autor: Dann LeBeau (2026) - https://dannlebeau.github.io/ownroute.github.io/
+# Derechos patrimoniales cedidos a Fundación Huella Local; ver LICENSE y AUTHORS.
 """
 Simplifica la geometria de data/Comunas.geojson (346 comunas, ~4 millones de
 vertices, 215MB) para que sea viable subirla a git y servirla desde GitHub
